@@ -1,0 +1,16 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.zip
+
+# Visual Studio / OS
+.vscode/
+*.sln
+*.suo
+*.exe
+*.dll
+*.pdb
+.DS_Store
+Thumbs.db
